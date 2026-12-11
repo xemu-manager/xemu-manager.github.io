@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xemu-manager.github.io/sitemap.xml
